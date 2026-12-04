@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cidinha Modas · Masculino e feminino em Santo Antônio do Aracanguá</title>
+  <meta name="description" content="Roupas masculinas e femininas para todas as idades no centro de Santo Antônio do Aracanguá (SP). Vestidos, jeans, camisetas, blusas e acessórios. Veja o catálogo e chame no WhatsApp.">
+  <meta property="og:title" content="Cidinha Modas">
+  <meta property="og:description" content="Moda masculina e feminina para a família inteira, no centro de Santo Antônio do Aracanguá.">
+  <meta property="og:image" content="assets/frames/desktop/f_0001.webp">
+  <meta name="theme-color" content="#283026">
+  <link rel="icon" href="assets/logo-mono.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/frames/desktop/f_0001.webp">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+<header class="topo">
+  <a href="#inicio" class="marca" aria-label="Cidinha Modas, início">
+    <img src="assets/logo-mono.png" alt="" class="marca-logo" width="44" height="39">
+    <span class="marca-texto">Cidinha Modas</span>
+  </a>
+  <nav class="menu" aria-label="Seções">
+    <a href="#sobre">A loja</a>
+    <a href="#familia">Família</a>
+    <a href="#catalogo">Catálogo</a>
+    <a href="#visite">Visite</a>
+    <a class="menu-cta" data-whats target="_blank" rel="noopener">WhatsApp</a>
+  </nav>
+</header>
+
+<main>
+
+  <!-- ABERTURA: fotos reais da loja tocando com a rolagem -->
+  <section id="inicio" class="cine" style="--altura: 440vh">
+    <div class="cine-palco">
+      <canvas class="cine-canvas" aria-hidden="true"></canvas>
+      <div class="cine-vinheta"></div>
+
+      <div class="momento" data-de="0" data-ate="0.30">
+        <div class="painel painel--vidro">
+          <h1 class="titulo-abertura">Moda masculina e feminina pra família inteira</h1>
+          <p class="apoio">Cidinha Modas · no centro de Santo Antônio do Aracanguá</p>
+        </div>
+      </div>
+      <div class="momento momento--direita" data-de="0.36" data-ate="0.66">
+        <div class="painel painel--vidro">
+          <p class="destaque">Do vestido longo estampado ao short jeans com cerejinhas bordadas.</p>
+        </div>
+      </div>
+      <div class="momento" data-de="0.72" data-ate="1">
+        <div class="painel painel--vidro">
+          <p class="destaque">Mais de 900 clientes satisfeitos. O próximo look é o seu.</p>
+          <a href="#catalogo" class="botao">Ver o catálogo</a>
+        </div>
+      </div>
+
+      <div class="cine-dica" aria-hidden="true"><span></span>role</div>
+    </div>
+  </section>
+
+  <!-- 01 · A LOJA -->
+  <section id="sobre" class="secao">
+    <img class="arte arte--direita arte--foto arte--retrato" src="assets/img/sobre.webp" alt="" loading="lazy">
+    <div class="secao-grade">
+      <div class="painel revelar">
+        <span class="rotulo">01</span>
+        <h2>Look que valoriza quem veste</h2>
+        <p>A gente ajuda vocês a se sentirem mais confiantes com roupas que valorizam cada um. Você experimenta com calma no provador e a gente ajuda a acertar o tamanho e o caimento antes de levar.</p>
+        <p>Vestido longo, conjunto jeans, camisa, camiseta básica, short, blusa de tricô e piranha de cabelo: tudo numa loja só, na Av. Dr. Pedro Junqueira de Andrade.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 · LOOKS PRA FAMÍLIA -->
+  <section id="familia" class="secao">
+    <img class="arte arte--esquerda arte--foto arte--retrato" src="assets/img/familia.webp" alt="" loading="lazy">
+    <div class="secao-grade secao-grade--direita">
+      <div class="painel revelar">
+        <span class="rotulo">02</span>
+        <h2>Looks pra família</h2>
+        <p>Pai e filho de camiseta no mesmo tom, mãe e filha combinando pra festa: dá pra montar o look da casa inteira numa visita só.</p>
+        <ul class="lista">
+          <li><strong>Masculino</strong><span>camisetas básicas, camisas e bermudas</span></li>
+          <li><strong>Feminino</strong><span>vestidos, conjuntos, blusas e jeans</span></li>
+          <li><strong>Criançada</strong><span>peças pra combinar com o pai e a mãe</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 · CATÁLOGO -->
+  <section id="catalogo" class="secao secao--larga secao--catalogo">
+    <div class="painel painel--cabecalho revelar">
+      <span class="rotulo">03</span>
+      <h2>Catálogo</h2>
+      <p>Peças que já passaram pela loja. Gostou de alguma? Toque em <em>Quero essa</em> e a gente responde no WhatsApp com os tamanhos e cores disponíveis.</p>
+      <div class="filtros" role="group" aria-label="Filtrar catálogo">
+        <button class="filtro ativo" data-filtro="todos" aria-pressed="true">Tudo</button>
+        <button class="filtro" data-filtro="feminino" aria-pressed="false">Feminino</button>
+        <button class="filtro" data-filtro="masculino" aria-pressed="false">Masculino e infantil</button>
+        <button class="filtro" data-filtro="jeans" aria-pressed="false">Jeans</button>
+        <button class="filtro" data-filtro="blusas" aria-pressed="false">Blusas</button>
+        <button class="filtro" data-filtro="acessorios" aria-pressed="false">Acessórios</button>
+      </div>
+    </div>
+
+    <div class="vitrine">
+      <article class="peca" data-cat="feminino" data-ref="012"><img src="assets/catalogo/p012.webp" alt="Vestido longo estampado azul" loading="lazy"><h3>Vestido longo estampado</h3><span>Feminino</span></article>
+      <article class="peca" data-cat="feminino" data-ref="010"><img src="assets/catalogo/p010.webp" alt="Vestido longo listrado rosa e branco" loading="lazy"><h3>Vestido listrado em camadas</h3><span>Feminino</span></article>
+      <article class="peca" data-cat="feminino" data-ref="047"><img src="assets/catalogo/p047.webp" alt="Vestido midi verde-oliva com botões" loading="lazy"><h3>Vestido verde-oliva com botões</h3><span>Feminino</span></article>
+      <article class="peca" data-cat="feminino" data-ref="049"><img src="assets/catalogo/p049.webp" alt="Vestido longo pink de alça" loading="lazy"><h3>Vestido pink de alça</h3><span>Feminino</span></article>
+      <article class="peca" data-cat="feminino" data-ref="051"><img src="assets/catalogo/p051.webp" alt="Vestido preto de renda" loading="lazy"><h3>Vestido de renda preto</h3><span>Feminino</span></article>
+      <article class="peca" data-cat="feminino" data-ref="052"><img src="assets/catalogo/p052.webp" alt="Vestido roxo de gola drapeada" loading="lazy"><h3>Vestido roxo de gola drapeada</h3><span>Feminino</span></article>
+      <article class="peca" data-cat="feminino" data-ref="009"><img src="assets/catalogo/p009.webp" alt="Vestido vermelho rodado" loading="lazy"><h3>Vestido vermelho rodado</h3><span>Feminino</span></article>
+      <article class="peca" data-cat="feminino" data-ref="011"><img src="assets/catalogo/p011.webp" alt="Look longo vinho com cinto" loading="lazy"><h3>Look longo vinho com cinto</h3><span>Feminino</span></article>
+      <article class="peca" data-cat="feminino jeans" data-ref="014"><img src="assets/catalogo/p014.webp" alt="Conjunto de camisa e saia jeans" loading="lazy"><h3>Conjunto camisa e saia jeans</h3><span>Feminino · Jeans</span></article>
+      <article class="peca" data-cat="feminino jeans" data-ref="016"><img src="assets/catalogo/p016.webp" alt="Conjunto de blusa e calça jeans" loading="lazy"><h3>Conjunto blusa e calça jeans</h3><span>Feminino · Jeans</span></article>
+      <article class="peca" data-cat="feminino" data-ref="048"><img src="assets/catalogo/p048.webp" alt="Conjunto preto de colete e calça" loading="lazy"><h3>Conjunto preto de colete</h3><span>Feminino</span></article>
+      <article class="peca" data-cat="masculino" data-ref="000"><img src="assets/catalogo/p000.webp" alt="Camiseta masculina azul" loading="lazy"><h3>Camiseta básica azul</h3><span>Masculino</span></article>
+      <article class="peca" data-cat="masculino" data-ref="001"><img src="assets/catalogo/p001.webp" alt="Camiseta masculina bege" loading="lazy"><h3>Camiseta básica bege</h3><span>Masculino</span></article>
+      <article class="peca" data-cat="masculino" data-ref="003"><img src="assets/catalogo/p003.webp" alt="Pai e filho com camisetas verdes iguais" loading="lazy"><h3>Pai e filho de verde</h3><span>Masculino · Infantil</span></article>
+      <article class="peca" data-cat="masculino" data-ref="002"><img src="assets/catalogo/p002.webp" alt="Pai e filho com camisetas cinza iguais" loading="lazy"><h3>Pai e filho de cinza</h3><span>Masculino · Infantil</span></article>
+      <article class="peca" data-cat="jeans" data-ref="088"><img src="assets/catalogo/p088.webp" alt="Short jeans claro com cerejas bordadas" loading="lazy"><h3>Short jeans com cerejas</h3><span>Jeans</span></article>
+      <article class="peca" data-cat="jeans" data-ref="089"><img src="assets/catalogo/p089.webp" alt="Short jeans escuro com florzinhas bordadas" loading="lazy"><h3>Short jeans com florzinhas</h3><span>Jeans</span></article>
+      <article class="peca" data-cat="jeans" data-ref="087"><img src="assets/catalogo/p087.webp" alt="Short jeans com bordado laranja" loading="lazy"><h3>Short jeans com bordado laranja</h3><span>Jeans</span></article>
+      <article class="peca" data-cat="blusas" data-ref="069"><img src="assets/catalogo/p069.webp" alt="Blusas de tricô com flores bordadas" loading="lazy"><h3>Blusa de tricô com flores</h3><span>Blusas</span></article>
+      <article class="peca" data-cat="blusas" data-ref="085"><img src="assets/catalogo/p085.webp" alt="Blusa preta com pérolas" loading="lazy"><h3>Blusa preta com pérolas</h3><span>Blusas</span></article>
+      <article class="peca" data-cat="blusas" data-ref="046"><img src="assets/catalogo/p046.webp" alt="Camisa branca com bordado floral" loading="lazy"><h3>Camisa branca bordada</h3><span>Blusas</span></article>
+      <article class="peca" data-cat="acessorios" data-ref="026"><img src="assets/catalogo/p026.webp" alt="Piranhas de cabelo em formato de flor" loading="lazy"><h3>Piranha de flor, tons neutros</h3><span>Acessórios</span></article>
+      <article class="peca" data-cat="acessorios" data-ref="027"><img src="assets/catalogo/p027.webp" alt="Piranhas de flor coloridas com pérola" loading="lazy"><h3>Piranha de flor colorida</h3><span>Acessórios</span></article>
+      <article class="peca" data-cat="acessorios" data-ref="029"><img src="assets/catalogo/p029.webp" alt="Piranha de cabelo dourada com cerejas" loading="lazy"><h3>Piranha dourada de cereja</h3><span>Acessórios</span></article>
+      <article class="peca" data-cat="acessorios" data-ref="028"><img src="assets/catalogo/p028.webp" alt="Presilhas de cabelo em formato de coração" loading="lazy"><h3>Presilha de coração</h3><span>Acessórios</span></article>
+    </div>
+
+    <div class="painel painel--nota revelar">
+      <p>Tem peça nova quase todo dia no Instagram. <a href="https://www.instagram.com/cidinhamodasof/" target="_blank" rel="noopener">Acompanhe @cidinhamodasof</a></p>
+    </div>
+  </section>
+
+  <!-- 04 · VISITE A LOJA -->
+  <section id="visite" class="secao secao--visite">
+    <img class="arte arte--fundo arte--foto arte--suave" src="assets/img/loja.webp" alt="" loading="lazy">
+    <div class="visite-grade">
+      <div class="painel revelar">
+        <span class="rotulo">04</span>
+        <h2>Venha provar</h2>
+        <p class="endereco">Av. Dr. Pedro Junqueira de Andrade, 701<br>Centro · Santo Antônio do Aracanguá · SP<br>CEP 16130-000</p>
+        <div class="acoes">
+          <a class="botao" href="https://www.google.com/maps/search/?api=1&query=Av.+Dr.+Pedro+Junqueira+de+Andrade+701+Santo+Ant%C3%B4nio+do+Aracangu%C3%A1+SP" target="_blank" rel="noopener">Como chegar</a>
+          <a class="botao botao--linha" data-whats target="_blank" rel="noopener">Chamar no WhatsApp</a>
+        </div>
+      </div>
+      <div class="painel revelar">
+        <h3>Horário de funcionamento</h3>
+        <dl class="horarios">
+          <div><dt>Segunda a sexta</dt><dd>9h às 17h30</dd></div>
+          <div><dt>Sábado</dt><dd>9h às 13h</dd></div>
+          <div><dt>Domingo</dt><dd>Fechado</dd></div>
+        </dl>
+        <p class="obs">Pausa para o almoço de segunda a sexta, das 11h20 às 13h.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="rodape">
+  <div class="painel rodape-painel">
+    <img src="assets/logo.png" alt="Cidinha Modas, masculino e feminino" class="rodape-logo" width="160" height="135" loading="lazy">
+    <span>Santo Antônio do Aracanguá · SP</span>
+    <a href="https://www.instagram.com/cidinhamodasof/" target="_blank" rel="noopener">@cidinhamodasof</a>
+    <span>© <span data-ano></span> Cidinha Modas</span>
+  </div>
+</footer>
+
+<a class="whats" target="_blank" rel="noopener" aria-label="Conversar no WhatsApp">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.4.7 4.7 1.9 6.7L3 29l6.9-2.1c1.9 1 4 1.6 6.1 1.6 7 0 12.7-5.6 12.7-12.6S23 3 16 3Zm0 23.1c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4.1 1.2 1.3-4-.3-.4a10.4 10.4 0 0 1-1.6-5.6C5.5 9.8 10.2 5.2 16 5.2s10.5 4.6 10.5 10.4S21.8 26.1 16 26.1Zm5.8-7.8c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.5-1.6-.9-.8-1.6-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.6.3-.5c.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.7 5 .8.4 1.4.6 1.9.7.8.3 1.6.2 2.2.1.7-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4Z"/></svg>
+</a>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
